@@ -1,0 +1,16 @@
+.app-footer {
+  text-align: center;
+  padding: 24px 20px 32px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.app-footer strong {
+  color: var(--text-primary);
+}
+
+.app-footer-tech {
+  margin-top: 4px;
+  font-size: 12px;
+  opacity: 0.8;
+}

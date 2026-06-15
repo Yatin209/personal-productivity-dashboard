@@ -1,0 +1,101 @@
+.greeting-page {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.greeting-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-md);
+  padding: 48px 40px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-avatar {
+  font-size: 76px;
+  color: var(--color-primary);
+  margin-bottom: 16px;
+}
+
+.greeting-card h1 {
+  font-size: 30px;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.greeting-card h2 {
+  font-size: 20px;
+  color: var(--color-primary);
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.greeting-card .subtitle {
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin-bottom: 28px;
+}
+
+.info-container {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.info-box {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--bg-input);
+  border-radius: var(--radius-sm);
+  padding: 18px 20px;
+  border: 1px solid var(--border-color);
+}
+
+.info-icon {
+  font-size: 24px;
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.info-box h4 {
+  font-size: 12px;
+  color: var(--text-secondary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 4px;
+}
+
+.info-box p {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.live-clock {
+  font-family: "Courier New", monospace;
+  letter-spacing: 0.05em;
+}
+
+@media (max-width: 600px) {
+  .greeting-card {
+    padding: 32px 22px;
+  }
+
+  .profile-avatar {
+    font-size: 56px;
+  }
+
+  .greeting-card h1 {
+    font-size: 24px;
+  }
+}

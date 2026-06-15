@@ -1,0 +1,59 @@
+:root {
+  /* Brand palette */
+  --color-primary: #2563eb;
+  --color-primary-light: #3b82f6;
+  --color-primary-dark: #1d4ed8;
+  --color-success: #16a34a;
+  --color-warning: #f59e0b;
+  --color-danger: #dc2626;
+  --color-purple: #7c3aed;
+
+  /* Light theme (default) */
+  --bg-body: #f3f6fb;
+  --bg-sidebar: #111827;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f9fafb;
+  --bg-input: #f9fafb;
+  --bg-elevated: #ffffff;
+
+  --text-primary: #111827;
+  --text-secondary: #6b7280;
+  --text-on-sidebar: #e5e7eb;
+  --text-on-sidebar-muted: #9ca3af;
+  --text-on-primary: #ffffff;
+
+  --border-color: #e5e7eb;
+  --shadow-sm: 0 1px 2px 0 rgba(17, 24, 39, 0.04);
+  --shadow-md: 0 4px 12px rgba(17, 24, 39, 0.06);
+  --shadow-lg: 0 12px 32px rgba(17, 24, 39, 0.1);
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+
+  --sidebar-width: 264px;
+  --sidebar-width-collapsed: 84px;
+  --navbar-height: 72px;
+
+  --transition-base: 0.25s ease;
+}
+
+[data-theme="dark"] {
+  --bg-body: #0f1419;
+  --bg-sidebar: #0a0e14;
+  --bg-card: #1a212e;
+  --bg-card-hover: #20293a;
+  --bg-input: #141b27;
+  --bg-elevated: #1a212e;
+
+  --text-primary: #f3f4f6;
+  --text-secondary: #9ca3af;
+  --text-on-sidebar: #e5e7eb;
+  --text-on-sidebar-muted: #6b7280;
+  --text-on-primary: #ffffff;
+
+  --border-color: #2a3344;
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.5);
+}
